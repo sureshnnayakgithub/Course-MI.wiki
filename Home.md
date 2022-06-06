@@ -8,6 +8,13 @@
 
 ![image](https://user-images.githubusercontent.com/101002065/172252155-0de22427-dc96-4d85-94aa-376ee8020504.png)
 
+![image](https://user-images.githubusercontent.com/101002065/172252321-163f747e-36bd-49de-a5e8-2fed833cbccb.png)
+
+![image](https://user-images.githubusercontent.com/101002065/172252340-195fe749-5f9f-4359-86e2-f962b2f056e9.png)
+
+![image](https://user-images.githubusercontent.com/101002065/172252366-57ba46ed-4c11-423d-8589-a1ecc9473d76.png)
+
+
 ## Data Engineer
 
 The role in any analytics setup responsible for creating robust pipelines to make sure that the team of analysts and scientists get the right and relevant data to work on is a data engineer. A data engineer is the first line for any analytics project, making sure that the right data is extracted from the right sources using the right tools. Once the data is captured, the next step of the process is the analysis.
