@@ -2,6 +2,11 @@
 
 # Prominent Roles in the Data Industry 
 
+![image](https://user-images.githubusercontent.com/101002065/172251967-b291d54f-a4cc-4cad-b7ba-ed590fea9886.png)
+
+![image](https://user-images.githubusercontent.com/101002065/172251991-58a4abb0-4587-4980-9664-faf2508886c2.png)
+
+
 ## Data Engineer
 
 The role in any analytics setup responsible for creating robust pipelines to make sure that the team of analysts and scientists get the right and relevant data to work on is a data engineer. A data engineer is the first line for any analytics project, making sure that the right data is extracted from the right sources using the right tools. Once the data is captured, the next step of the process is the analysis.
@@ -11,13 +16,6 @@ The role in any analytics setup responsible for creating robust pipelines to mak
 ## Business Analyst
 
 A key player in the analysis process is the business analysts. These professionals traditionally looked after helping organisations building strategies based on the insights they develop from their current business, their experience so far and their gut feel. However, with the advent of new technologies and with the increase in data, organisations can now leverage their data and draw meaningful conclusions out of it to study their current business and also plan for their future. 
-
-![image](https://user-images.githubusercontent.com/101002065/172251967-b291d54f-a4cc-4cad-b7ba-ed590fea9886.png)
-
-![image](https://user-images.githubusercontent.com/101002065/172251991-58a4abb0-4587-4980-9664-faf2508886c2.png)
-
-
-
  
 
 Once they devise technical solutions and set up the evaluation metrics designed for the problem, it is also their task to explain all the insights drawn to the higher management. This is done with good visualisation and communication and data storytelling skills. They, of course, need to have a stronghold on some business processes as well.
