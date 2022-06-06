@@ -30,3 +30,7 @@ Like any other scientist, a data scientist has a fair few numbers of tools in he
 
 
 
+[The structure of your Data Team](https://data36.com/data-team-structure-data-organization/)
+
+[What Should be the Analytics Organization Structure?](https://medium.com/analytics-and-data/what-should-be-the-analytics-organization-structure-a8b54d5ff1d1)
+
