@@ -18,3 +18,20 @@ This field solves business problems by answering the question ‘What can be don
 
 ### Predictive Analytics: 
 This field solves business problems by answering the question ‘What should be done in future based on the findings of the business problem’.
+
+
+## Roles of a Business Intelligence Professional
+
+Study the key requirements of clients and  business requirements
+Devise strong data-driven strategies
+Ensures clear communication between technical and non-technical stakeholders
+Data Storytelling and Visualisation Skills
+ 
+
+## Roles of a Data Analyst
+
+Devise suitable data-driven solutions
+Give advice on data storage policies
+Help in improving the quality and accuracy of the data
+Analyze large amounts of data and derive meaningful insights
+Data Storytelling and Visualisation Skills
