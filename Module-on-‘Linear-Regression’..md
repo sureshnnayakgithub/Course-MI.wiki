@@ -95,3 +95,35 @@ Unsupervised learning
 Feedback:
 This can be addressed using an unsupervised learning algorithm, in which you group patients into different clusters.
 
+
+## Regression Line
+
+https://www.mathsisfun.com/equation_of_line.html 
+![image](https://user-images.githubusercontent.com/101002065/172258774-87325df2-5da5-45f1-82d1-28d033b885e6.png)
+
+Intercept of a Straight Line
+What is the intercept of the given line? Use the graph given above to answer this question.
+
+
+3
+
+✓ Correct
+Feedback:
+The value of y when x = 0 in the given straight line is 3. So, the intercept in this case is 3.
+
+
+What is the slope of the given line? Use the graph given above to answer this question.
+
+1/2
+
+✓ Correct
+Feedback:
+The slope of any straight line can be calculated by (y₂ - y₁)/(x₂ - x₁), where (x₁, y₁) and (x₂, y₂) are any two points through which the given line passes. This line passes through (0,3) and (2, 4); so, the slope of this line would be (4-3)/(2-0) = ½.
+
+What would be the equation of the given line?
+
+Y = X/2 + 3
+
+✓ Correct
+Feedback:
+The standard equation of a straight line is y = mx + c, where m is the slope and c is the intercept. In this case, m = ½ and c = 3. So, the equation would be Y = X/2 + 3.
