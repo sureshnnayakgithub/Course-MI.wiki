@@ -31,21 +31,16 @@ You can classify machine learning models into two broad categories:
 
 ### Supervised learning methods
 
-Past data with labels is used for building the model.
-Regression and classification algorithms fall under this category.
+* Past data with labels is used for building the model.
+* Regression and classification algorithms fall under this category.
 
 ### Unsupervised learning methods
 
-No predefined labels are assigned to past data.
-Clustering algorithms fall under this category.
+* No predefined labels are assigned to past data.
+* Clustering algorithms fall under this category.
 
 ![image](https://user-images.githubusercontent.com/101002065/172257418-3de07a95-945d-4539-b14f-0d22cc3c7b0c.png)
 
-
-
-Q&A
-Introduction to Machine Learning
-Till now you have learnt to explore and get insights out of data. Now we will be having a look at measuring relationships between variable through modeling.
 
 
 
