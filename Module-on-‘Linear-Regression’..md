@@ -139,15 +139,18 @@ https://www.youtube.com/watch?v=ufSiKnskey4
 ### Best Fit Line
 In regression, a best fit line is a line that fits the given scatter plot in the best way. Let’s see how you can define the notion of a best fit line.
 
+
+What is the main criterion used to determine the best-fitting regression line?
+
+The line that minimises the sum of squares of distances of points from the regression line
+
+✓ Correct
+Feedback:
+The criterion is given by the ordinary least squares (OLS) method, which states that the sum of squares of residuals should be minimum. 
+
+
 ### Least Squares Regression Line
 
-
-### Gradient descent
-Gradient descent is an optimisation algorithm that optimises the objective function (cost function for linear regression) to reach the optimal solution.
-
-
-
-### Least Squares Regression Line
 The coefficients of the least squares regression line are determined by the ordinary least squares method, which essentially means minimising the sum of the squares of the:
 
 (y-coordinates of the actual data) - (y-coordinates of the predicted data)
@@ -156,14 +159,12 @@ The coefficients of the least squares regression line are determined by the ordi
 Feedback:
 The ordinary least squares method has a criterion of the minimisation of the sum of squares of residuals. Residuals are defined as the difference between the y-coordinates of the actual data and the y-coordinates of the predicted data.
 
-### Best Fit Regression Line
-What is the main criterion used to determine the best-fitting regression line?
+### Gradient descent
+Gradient descent is an optimisation algorithm that optimises the objective function (cost function for linear regression) to reach the optimal solution.
 
-The line that minimises the sum of squares of distances of points from the regression line
 
-✓ Correct
-Feedback:
-The criterion is given by the ordinary least squares (OLS) method, which states that the sum of squares of residuals should be minimum. 
+
+
 
 
 Differentiate the function w.r.t the parameter and equate to 0.
@@ -200,3 +201,24 @@ Substituting the values of x and y obtained in the previous questions, find the 
 
 ✓ Correct
 0
+
+
+## Strength of Simple Linear Regression
+
+**RSS (Residual Sum of Squares)**
+
+In the previous example of marketing spend (in lakh rupees) and sales amount (in crore rupees), let’s assume that you get the same data in different units: marketing spend (in lakh rupees) and sales amount (in dollars). Do you think there will be any change in the value of the RSS due to a change in the units (as compared to the value calculated in the Excel demonstration)?
+
+
+Yes, the value of the RSS will change because the units are changed.
+
+✓ Correct
+Feedback:
+The RSS for any regression line is given by this expression: 
+ RSS is the sum of the squared difference between the actual and the predicted values, and its value will change if the units change, as it has units of ​y^2
+
+​. For example, (₹140 - ₹70)^2 = 4900, whereas (2 USD - 1 USD)^2 = 1. So, the value of the RSS is different varies when the units are changed.
+
+
+## R-squared, RSS and TSS
+
