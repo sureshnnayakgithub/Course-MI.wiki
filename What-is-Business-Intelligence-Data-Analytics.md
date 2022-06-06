@@ -35,3 +35,5 @@ Give advice on data storage policies
 Help in improving the quality and accuracy of the data
 Analyze large amounts of data and derive meaningful insights
 Data Storytelling and Visualisation Skills
+
+![image](https://user-images.githubusercontent.com/101002065/172254600-71c9bd0d-b3fb-4c0c-8bd4-0e4154bb1631.png)
