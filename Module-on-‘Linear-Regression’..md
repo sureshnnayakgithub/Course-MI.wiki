@@ -127,3 +127,76 @@ Y = X/2 + 3
 ✓ Correct
 Feedback:
 The standard equation of a straight line is y = mx + c, where m is the slope and c is the intercept. In this case, m = ½ and c = 3. So, the equation would be Y = X/2 + 3.
+
+
+### simple linear regression model
+A simple linear regression model attempts to explain the relationship between a dependent variable and an independent one using a straight line.
+
+The independent variable is also known as the predictor variable, and the dependent variables are also known as the output variables.
+
+https://www.youtube.com/watch?v=ufSiKnskey4
+
+### Best Fit Line
+In regression, a best fit line is a line that fits the given scatter plot in the best way. Let’s see how you can define the notion of a best fit line.
+
+### Least Squares Regression Line
+
+
+### Gradient descent
+Gradient descent is an optimisation algorithm that optimises the objective function (cost function for linear regression) to reach the optimal solution.
+
+
+
+### Least Squares Regression Line
+The coefficients of the least squares regression line are determined by the ordinary least squares method, which essentially means minimising the sum of the squares of the:
+
+(y-coordinates of the actual data) - (y-coordinates of the predicted data)
+
+✓ Correct
+Feedback:
+The ordinary least squares method has a criterion of the minimisation of the sum of squares of residuals. Residuals are defined as the difference between the y-coordinates of the actual data and the y-coordinates of the predicted data.
+
+### Best Fit Regression Line
+What is the main criterion used to determine the best-fitting regression line?
+
+The line that minimises the sum of squares of distances of points from the regression line
+
+✓ Correct
+Feedback:
+The criterion is given by the ordinary least squares (OLS) method, which states that the sum of squares of residuals should be minimum. 
+
+
+Differentiate the function w.r.t the parameter and equate to 0.
+
+For minimisation – the function value of the double differential should be greater than 0.
+For maximisation - the function value of the double differential should be less than 0.
+
+
+Differentiation w.r.t x
+Consider a function  f (x,y)= (x-y-1)^2 + (3x-2y-1)^2. Answer the following questions (which are steps to minimise a cost function) and finally obtain the minimum value of the function f(x,y).
+
+Select the correct function g(x,y) obtained by differentiating f(x,y) w.r.t x.
+
+✓ Correct
+2(10x-7y-4)
+
+
+Differentiation w.r.t y
+Consider a function f (x,y)= (x-y-1)^2 + (3x-2y-1)^2 . Answer the following questions (which are steps to minimise a cost function) and finally obtain the minimum value of the function f (x,y).
+
+Select the correct function h(x,y) obtained by differentiating f (x,y) w.r.t y.
+
+✓ Correct
+2(-7x+5y+3)
+
+Simultaneous Equations
+Find out the values of x and y obtained by equating g(x,y) = 2(10x-7y-4) and h(x,y) = 2(-7x+5y+3) to 0 and solving the linear equations.
+
+✓ Correct
+x=-1, y=-2
+
+Minimum Value
+Substituting the values of x and y obtained in the previous questions, find the minimum value of f (x,y)= (x-y-1)^2 + (3x-2y-1)^2.
+
+✓ Correct
+0
