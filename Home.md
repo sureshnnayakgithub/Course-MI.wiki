@@ -1,4 +1,4 @@
-Welcome to the Course-MI wiki!
+# Welcome to the Course-MI wiki!
 
 # Prominent Roles in the Data Industry 
 
@@ -33,4 +33,26 @@ Like any other scientist, a data scientist has a fair few numbers of tools in he
 [The structure of your Data Team](https://data36.com/data-team-structure-data-organization/)
 
 [What Should be the Analytics Organization Structure?](https://medium.com/analytics-and-data/what-should-be-the-analytics-organization-structure-a8b54d5ff1d1)
+
+
+
+
+**# Data Science Specialisations**
+- Data Engineering
+- Business Intelligence and Data analysts
+- Business Analytics
+- Deep Learning
+- Natural Language processing 
+
+[Big Data Engineers: Myths vs. Reality | Myth Debunked | upGrad](https://www.youtube.com/watch?v=Vl-8PCSr4Zk)
+
+[What is data engineering? What does a data engineer do? What are the common responsibilities of a data engineer?](https://www.quora.com/What-is-data-engineering-What-does-a-data-engineer-do-What-are-common-responsibilities-of-a-data-engineer)
+
+[Data Engineers are not just technology experts](https://towardsdatascience.com/data-engineers-are-not-just-technology-experts-45d03b14adb)
+
+[Big Data, for better or worse: 90% of world's data generated over last two years](https://www.sciencedaily.com/releases/2013/05/130522085217.htm)
+
+
+
+
 
