@@ -284,3 +284,50 @@ Feedback:
 The R² value is given by 1 - (RSS/TSS). So, in this case, the R² value would be 1 - (6.25 / 14).
 
 
+R-squared
+The strength of a linear regression line is determined by the value of the R-squared. If this value is found to be 0, what does it imply?
+
+No variance in the data is being explained by the fitted line.
+
+✓ Correct
+Feedback:
+Correct! The value of R-squared lies between 0 and 1, where 1 implies that the variance in the data is being explained by the model, and 0 implies that none of the variance values is being explained by the model. Obviously, it is very difficult to achieve either of the extreme values.
+
+
+
+Correlation
+The following two straight lines were fitted for two sets of datapoints:
+![image](https://user-images.githubusercontent.com/101002065/172463827-a863bbe4-8d01-45d1-8131-5e825bb35c14.png)
+![image](https://user-images.githubusercontent.com/101002065/172463850-99d84601-f064-4766-8646-33a629efad22.png)
+
+What will the value of the correlation coefficients be for each of the two cases?
+
+1 and 1
+
+✓ Correct
+Feedback:
+Notice that the relationship between X and y is perfectly linear in both cases. Their slopes are 1 and 0.5. But since all the points lie on the straight line, the correlation coefficient would be 1. The slope of the straight line does not determine the correlation between the variable
+
+
+Correlation
+Suppose that you run a linear regression on the data, where you have X as the independent variable and y as the target variable. You find that the correlation between y and X is -0.92. What can you say in this situation?
+
+X and y are strongly related.
+
+✓ Correct
+Feedback:
+Correct! The absolute value of the correlated coefficient is very high. The negative sign just implies that X and y are negatively correlated. Hence, they have a very strong negative correlation.
+
+
+
+Machine Learning Models
+A Singapore-based startup Healin launched an app called JustShakeIt, which enables a user to send an emergency alert to emergency contacts and/or caregivers simply by shaking the phone with one hand. The program uses a machine learning algorithm to distinguish between actual emergency shakes and everyday jostling, using data with labels.
+
+What kind of problem is this?
+
+Supervised learning-Classification
+
+✓ Correct
+Feedback:
+The algorithm has to distinguish between actual emergency shakes and everyday jostling. Here, your output variable has predefined labels (shake/jostle), which are categorical in nature. So, this is a supervised learning-classification problem.
+
