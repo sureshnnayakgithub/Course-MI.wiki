@@ -222,3 +222,36 @@ The RSS for any regression line is given by this expression:
 
 ## R-squared, RSS and TSS
 
+
+Residual Sum of Squares (RSS)
+Find the value of the RSS for this regression line.
+![image](https://user-images.githubusercontent.com/101002065/172460131-ff2e725d-e927-4d94-8e4c-cf7b9229cc78.png)
+
+
+6.25
+
+✓ Correct
+Feedback:
+The residuals for all 5 points are -0.5, 1, 0, -2, 1. The sum of squares of all 5 residuals would be 0.25 + 1 + 0 + 4 + 1 = 6.25.
+
+Total Sum of Squares (TSS)
+Find the value of the TSS for this regression line.
+
+14
+
+✓ Correct
+Feedback:
+The average of the y-value for all the data points (3 + 5 + 5 + 4 + 8)/5 = 25/5 = 5. So, the term for each datapoint would be -2, 0, 0, -1, 3. The squared sum of these terms would be 4 + 0 + 0 + 1 + 9 = 14.
+
+R²
+The RSS for this example comes out to be 6.25, and the TSS comes out to be 14.
+
+What would be the R² for this regression line?
+
+1 - (6.25/14)
+
+✓ Correct
+Feedback:
+The R² value is given by 1 - (RSS/TSS). So, in this case, the R² value would be 1 - (6.25 / 14).
+
+
