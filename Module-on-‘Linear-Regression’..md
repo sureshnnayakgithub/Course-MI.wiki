@@ -95,7 +95,7 @@ Unsupervised learning
 
 ### Question 2:
 
-dentify what type of problem this is:
+Identify what type of problem this is:
 
 You feed a large collection of spam emails to the learning model to identify the different subgroups of these spam emails. No labels are presents in the data set.
 
@@ -331,3 +331,143 @@ Supervised learning-Classification
 Feedback:
 The algorithm has to distinguish between actual emergency shakes and everyday jostling. Here, your output variable has predefined labels (shake/jostle), which are categorical in nature. So, this is a supervised learning-classification problem.
 
+
+
+Q&A
+Graded Questions
+
+
+Question 1/1
+Mandatory
+Question 1
+Incorrect
+
+
+Question 1/1
+Mandatory
+Regression in Machine Learning
+Select all the tasks where linear regression algorithm can be applied.
+
+(More than 1 option may be correct.)
+
+
+You have a dataset of BMI (body mass index) and the fat percentage of the customers of a fitness centre. Now, the fitness centre wants to predict the fat percentage of a new customer, given his BMI.
+
+✓ Correct
+Feedback:
+Here, the output variable (dependent variable, which is to be predicted) is the fat percentage, which is a numeric variable. So, this is a regression task.
+
+
+You have collected data from a house rental website like commonfloor.com. The data has the rental prices of apartments and customer ratings as HIGH or LOW. You want to predict the customer rating, given the rental price of a new house.
+
+
+You want to predict the sales of a retail store based on its size, given the dataset of sales of retail stores and their sizes.
+
+✓ Correct
+Feedback:
+Here, the output variable (dependent variable, which is to be predicted) is sales, which is a numeric variable. So, this is a regression task.
+
+
+You want to predict whether a customer is likely to leave the telecom network.
+
+
+## Q&A
+Assumptions of Simple Linear Regression
+Before moving on to the Python code, we need to address an important aspect of linear regression: the assumptions of linear regression.
+
+ 
+
+While building a linear model, you assume that the target variable and the input variables are linearly dependent. But do you need any assumptions other than this?
+
+
+You are making inferences on the 'population' using a 'sample'. The assumption that variables are linearly dependent is not enough to generalise the results you obtain on a sample to the population, which is much larger in size than the sample. Thus, you need to have certain assumptions in place in order to make inferences.
+
+ 
+
+Let's understand the importance of each assumption one by one:
+
+ 
+
+There is a linear relationship between X and Y:
+
+X and Y should display some sort of a linear relationship; otherwise, there is no use of fitting a linear model between them.
+ 
+
+
+Error terms are normally distributed with mean zero(not X, Y):
+
+There is no problem if the error terms are not normally distributed if you just wish to fit a line and not make any further interpretations.
+But if you are willing to make some inferences on the model that you have built (you will see this in the coming segments), you need to have a notion of the distribution of the error terms. One particular repercussion of the error terms not being normally distributed is that the p-values obtained during the hypothesis test to determine the significance of the coefficients become unreliable. (You'll see this in a later segment)
+The assumption of normality is made, as it has been observed that the error terms generally follow a normal distribution with mean equal to zero in most cases.
+ 
+
+
+
+Error terms are independent of each other:
+
+The error terms should not be dependent on one another (like in a time-series data wherein the next value is dependent on the previous one).
+ 
+
+Error terms have constant variance (homoscedasticity):
+
+The variance should not increase (or decrease) as the error values change.
+Also, the variance should not follow any pattern as the error terms change.
+ 
+
+You will look at each of these assumptions in more detail later and validate these while building the model.
+
+ 
+
+You can also go through the following [link ](http://people.duke.edu/~rnau/testing.htm)to see what happens when the assumptions are violated. But things will anyway get clearer once we keep moving ahead.
+
+
+
+Assumptions of Simple Linear Regression
+What will be the effect of the error terms not being homoscedastic in nature?
+
+
+The inferences made on the model would be unreliable.
+
+✓ Correct
+Feedback:
+Yes! Even if you fit a line through the data, you cannot make inferences about the model. The parameters used to make inferences (which you will study in later segments) will become highly unreliable.
+
+
+Assumptions of Simple Linear Regression
+You saw the following image in the lecture. What all assumptions on the error terms is this image referring to?
+
+
+
+
+The error terms are normally distributed.
+
+✓ Correct
+Feedback:
+Yes. From the image, it is evident that the error terms are normally distributed. But is something missing?
+
+
+The mean in the distribution of the error terms is zero.
+
+✓ Correct
+Feedback:
+Yes. If you look at the image carefully, you will see that the two bell curves shown have a mean of zero. 
+
+
+
+If it is still not clear, think of it like this: The means of each of these normal distributions are shown to be lying on the line. Now, if the error term lies on the line itself, that would mean that the error term is actually zero.
+
+ 
+
+But are you still missing something?
+
+
+The error terms have constant variance.
+
+✓ Correct
+Feedback:
+Yes. If you look at the image, in both the distributions, the standard deviation is shown to be sigma, which refers to the assumption that the error terms have a constant variance.
+
+But are you missing something?
+
+
+None of the above
